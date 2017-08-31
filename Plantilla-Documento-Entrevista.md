@@ -1,0 +1,1 @@
+[Documento de Entrevista (plantilla)](http://dpinto.cs.buap.mx/bd/reqini.pdf)
